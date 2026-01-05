@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>superamrit — Fashion</title>
+  <style>
+    :root{ --bg:#fafbfd; --muted:#64748b; --accent:#111827; }
+    *{box-sizing:border-box}
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+      color: #0f172a;
+      background: var(--bg);
+      -webkit-font-smoothing:antialiased;
+    }
+    .header { display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; background: rgba(255,255,255,0.6); box-shadow: 0 2px 8px rgba(15,23,42,0.04); position:sticky; top:0; backdrop-filter: blur(6px); }
+    .logo { font-weight:700; letter-spacing:1px; font-size:1.05rem; }
+    .nav a{ margin-left:1rem; color:#334155; text-decoration:none; font-weight:500; }
+
+    .hero { display:flex; align-items:center; justify-content:center; padding:4rem 1rem; background: linear-gradient(135deg,#fff7ed,#eef2ff); }
+    .hero .inner{ max-width:1100px; display:grid; grid-template-columns: 1fr 420px; gap:2rem; align-items:center; }
+    .hero h1 { font-size:2.2rem; margin:0 0 1rem 0; line-height:1.05; }
+    .hero p { margin:0 0 1.5rem 0; color:var(--muted); }
+    .cta { display:inline-block; background:var(--accent); color:white; padding:0.75rem 1.2rem; border-radius:8px; text-decoration:none; }
+    .mock { height:320px; border-radius:12px; background:linear-gradient(135deg,#fde68a,#fb7185); display:flex; align-items:center; justify-content:center; color:white; font-weight:700; }
+
+    .section { padding:3rem 1rem; max-width:1100px; margin:0 auto; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:1.25rem; }
+    .card { background:white; border-radius:12px; padding:1rem; box-shadow:0 6px 18px rgba(15,23,42,0.04); display:flex; flex-direction:column; }
+    .thumb { height:220px; border-radius:10px; background:linear-gradient(135deg,#60a5fa,#a78bfa); display:flex; align-items:center; justify-content:center; color:white; font-weight:700; margin-bottom:0.75rem; }
+    .product-name { font-weight:600; margin:0 0 0.25rem 0; }
+    .price { color:var(--muted); margin-bottom:0.75rem; }
+    .btn { background:var(--accent); color:white; padding:0.5rem 0.75rem; border-radius:8px; text-decoration:none; align-self:flex-start; }
+
+    .footer { padding:2rem 1rem; text-align:center; color:#94a3b8; font-size:0.9rem; }
+
+    @media (max-width:680px){ .hero .inner{ grid-template-columns:1fr; } .thumb{height:180px} .mock{height:220px} .header{padding:0.75rem 1rem} }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">superamrit</div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#">Home</a>
+      <a href="#">Collection</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="inner">
+      <div>
+        <h1 id="hero-heading">Effortless, modern clothing by <strong>superamrit</strong></h1>
+        <p>Timeless silhouettes, sustainable fabrics, and a refined aesthetic—crafted for everyday confidence.</p>
+        <a class="cta" href="#featured">Shop the collection</a>
+      </div>
+      <div class="mock" aria-hidden="true">New season collection</div>
+    </div>
+  </section>
+
+  <section id="featured" class="section">
+    <h2 style="margin:0 0 1rem 0;">Featured</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="thumb">Classic Tee</div>
+        <div class="product-name">Classic Tee</div>
+        <div class="price">$29</div>
+        <a class="btn" href="#">Shop</a>
+      </article>
+      <article class="card">
+        <div class="thumb">Relaxed Shirt</div>
+        <div class="product-name">Relaxed Shirt</div>
+        <div class="price">$49</div>
+        <a class="btn" href="#">Shop</a>
+      </article>
+      <article class="card">
+        <div class="thumb">Rib Knit</div>
+        <div class="product-name">Rib Knit</div>
+        <div class="price">$59</div>
+        <a class="btn" href="#">Shop</a>
+      </article>
+      <article class="card">
+        <div class="thumb">Oversized Jacket</div>
+        <div class="product-name">Oversized Jacket</div>
+        <div class="price">$129</div>
+        <a class="btn" href="#">Shop</a>
+      </article>
+      <article class="card">
+        <div class="thumb">Pleat Skirt</div>
+        <div class="product-name">Pleat Skirt</div>
+        <div class="price">$79</div>
+        <a class="btn" href="#">Shop</a>
+      </article>
+      <article class="card">
+        <div class="thumb">Everyday Tote</div>
+        <div class="product-name">Everyday Tote</div>
+        <div class="price">$39</div>
+        <a class="btn" href="#">Shop</a>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 <strong>superamrit</strong> — Minimal fashion • <a href="#" style="color:inherit;text-decoration:underline">Privacy</a></p>
+  </footer>
+</body>
+</html>
